@@ -1,0 +1,107 @@
+# Code-Review-Template
+
+
+## 1. Basic Info
+ - Reviewer: Felix East
+ - Author of code: Gavin Underwood
+ - Project name: Curses Project
+ - Date: 4/28/26
+
+---
+
+## 2. What the Code is Supposed to Do
+
+In my understanding, this program is trying to be a dungeon crawler that compares stats against each other to see if the creature or the player lives
+
+
+---
+
+## 3. Functionality Check
+
+Does the code work as expected?
+
+- [ ] Works as expected  
+- [X] Partially works  
+- [ ] Does not work  
+
+**Notes:**
+- What works: Starts the screen, attempts an input but has no visual
+- What doesn't work: pretty much everything else
+- Any error messages: yes, return func(stdscr, *args, **kwds), row += game_data['obstacle'], draw_board(stdscr)
+
+---
+
+## 4. Code Clarity & Readability
+
+- [ ] Easy to read  
+- [X] Somewhat confusing  
+- [ ] Hard to follow  
+
+**Comments:**
+- Are variable names meaningful? yes, they make sense for what theyre used for
+- Are functions clearly named? yes
+- Is the code logically organized? for the most part, some of it is jumbled or out of order
+
+---
+
+## 5. Structure & Design
+
+- [X] Well structured  
+- [ ] Needs improvement  
+- [ ] Disorganized  
+
+**Comments:**
+- Are functions used well? yes
+- Is there repeated code that could be simplified? no
+- Could anything be broken into smaller functions? there are certain things in classes that could be removed
+
+---
+
+## 6. Python Best Practices
+
+- [ ] Good practices used  
+- [X] Some issues  
+- [ ] Major issues  
+
+**Check for:**
+- Proper indentation
+- Clean and readable code
+- Appropriate use of loops and conditionals
+- Avoidance of unnecessary global variables
+
+---
+
+## 7. Bugs or Issues Found
+
+Be specific and helpful.
+fix the left over functions from Mr jacksons code
+organize a little if possible
+
+---
+
+## 8. Suggested Improvements
+
+Provide actionable suggestions:
+add more comments so its easier to readable 
+
+
+---
+
+## 9. Positive Feedback
+
+List at least two things done well:
+sorted well
+concise for what he has written
+
+---
+
+## 10. Final Summary
+
+Overall evaluation:
+
+- [ ] Excellent  
+- [X] Good  
+- [ ] Needs improvement  
+- [ ] Needs significant revision  
+
+**Summary:**
